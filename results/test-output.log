@@ -1,0 +1,15 @@
+?   	github.com/hi120ki/inference-provider-desync-lab/cmd/poc	[no test files]
+=== RUN   TestVulnDowngradeLeaksVictimResponse
+    h2downgrade_test.go:34: LEAK CONFIRMED (downgrade): attacker received victim marker "MARKER-TENANT-VICTIM-9035"
+--- PASS: TestVulnDowngradeLeaksVictimResponse (0.16s)
+=== RUN   TestFixedDowngradeDoesNotLeak
+    h2downgrade_test.go:67: NO LEAK (downgrade): fixed proxy delivered each response to its own requester
+--- PASS: TestFixedDowngradeDoesNotLeak (0.16s)
+=== RUN   TestVulnProxyLeaksVictimResponse
+    scenario_test.go:32: LEAK CONFIRMED: attacker received victim marker "MARKER-TENANT-VICTIM-9035"
+--- PASS: TestVulnProxyLeaksVictimResponse (0.78s)
+=== RUN   TestFixedProxyDoesNotLeak
+    scenario_test.go:64: NO LEAK: fixed proxy delivered each response to its own requester
+--- PASS: TestFixedProxyDoesNotLeak (1.56s)
+PASS
+ok  	github.com/hi120ki/inference-provider-desync-lab/internal	3.269s

@@ -1,0 +1,7 @@
+module github.com/hi120ki/inference-provider-desync-lab
+
+go 1.27
+
+require golang.org/x/net v0.65.0
+
+require golang.org/x/text v0.45.0 // indirect
